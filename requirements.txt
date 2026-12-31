@@ -1,0 +1,10 @@
+notebook
+numpy
+pandas
+matplotlib
+beautifulsoup4
+requests
+fastapi
+uvicorn
+httpx
+sqlalchemy

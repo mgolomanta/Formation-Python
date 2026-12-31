@@ -1,0 +1,16 @@
+# Fichiers créés en exécutant les notebooks
+*.db
+*.log
+*.csv
+*.json
+*.txt
+!requirements.txt
+3_avance/*.png
+2_intermediaire/*.py
+2_intermediaire/*/
+
+# Python et Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.vscode/
