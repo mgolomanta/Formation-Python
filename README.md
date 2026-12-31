@@ -1,8 +1,8 @@
 # Formation Python, du débutant à l'avancé
 
-J'ai préparé ce cours pour mes étudiants. Il part de zéro, avec la première variable, et va jusqu'aux API et aux bases de données. Je le partage ici pour que tout le monde puisse apprendre avec.
+Un cours gratuit et ouvert à tous pour apprendre Python pas à pas. Il part de zéro, avec la première variable, et va jusqu'aux API et aux bases de données.
 
-Le cours est en français. Il contient 32 chapitres, tous sous forme de notebooks : l'explication est juste au-dessus du code, et vous pouvez modifier et relancer chaque exemple. Les exemples parlent de choses simples : des notes d'étudiants, des ventes, un compte bancaire, une bibliothèque.
+Le cours est en français. Il contient 32 chapitres, tous sous forme de notebooks : l'explication est juste au-dessus du code, et vous pouvez modifier et relancer chaque exemple. Les exemples parlent de choses simples : des notes, des ventes, un compte bancaire, une bibliothèque.
 
 ## Pour qui ?
 
@@ -100,6 +100,6 @@ Une question sur le cours ? Écrivez-moi : pelengana1@gmail.com
 
 ---
 
-**In English.** This is a free Python course, written in French, from the first variable to APIs and databases. It has 32 notebooks in three levels (beginner, intermediate, advanced), with exercises. You can open any chapter in Colab from the tables above. Contributions are welcome.
+**In English.** This is a free Python course, open to everyone and written in French, from the first variable to APIs and databases. It has 32 notebooks in three levels (beginner, intermediate, advanced), with exercises. You can open any chapter in Colab from the tables above. Contributions are welcome.
 
 The author, Golomanta Mahamadou, is a data scientist and IT trainer. They founded DonniyaMali (an online library) and DataMali (a data science and AI community in Mali), and are co-founder and CTO of LocaleNLP.
