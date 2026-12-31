@@ -16,17 +16,17 @@ Les bases du langage. À la fin, vous savez écrire un petit programme qui lit d
 
 | Chapitre | Ouvrir |
 |---|---|
-| [1. Variables, Types et Affichage](1_debutant/Chapitre_01_Variables_et_types.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/1_debutant/Chapitre_01_Variables_et_types.ipynb) |
-| [2. Les Entrées et les Sorties](1_debutant/Chapitre_02_Entrees_et_sorties.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/1_debutant/Chapitre_02_Entrees_et_sorties.ipynb) |
-| [3. Les Opérateurs et les Expressions](1_debutant/Chapitre_03_Operateurs.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/1_debutant/Chapitre_03_Operateurs.ipynb) |
-| [4. Les Structures Conditionnelles](1_debutant/Chapitre_04_Conditions.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/1_debutant/Chapitre_04_Conditions.ipynb) |
-| [5. Les Boucles](1_debutant/Chapitre_05_Boucles.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/1_debutant/Chapitre_05_Boucles.ipynb) |
-| [6. Les Chaînes de Caractères](1_debutant/Chapitre_06_Chaines_de_caracteres.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/1_debutant/Chapitre_06_Chaines_de_caracteres.ipynb) |
-| [7. Les Listes et les Tuples](1_debutant/Chapitre_07_Listes_et_tuples.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/1_debutant/Chapitre_07_Listes_et_tuples.ipynb) |
-| [8. Les Dictionnaires et les Ensembles](1_debutant/Chapitre_08_Dictionnaires_et_ensembles.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/1_debutant/Chapitre_08_Dictionnaires_et_ensembles.ipynb) |
-| [9. Les Compréhensions](1_debutant/Chapitre_09_Comprehensions.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/1_debutant/Chapitre_09_Comprehensions.ipynb) |
-| [10. Les Fonctions](1_debutant/Chapitre_10_Fonctions.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/1_debutant/Chapitre_10_Fonctions.ipynb) |
-| [11. Les Fichiers](1_debutant/Chapitre_11_Fichiers.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/1_debutant/Chapitre_11_Fichiers.ipynb) |
+| [1. Variables, Types et Affichage](1_debutant/Chapitre_01_Variables_et_types.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/1_debutant/Chapitre_01_Variables_et_types.ipynb) |
+| [2. Les Entrées et les Sorties](1_debutant/Chapitre_02_Entrees_et_sorties.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/1_debutant/Chapitre_02_Entrees_et_sorties.ipynb) |
+| [3. Les Opérateurs et les Expressions](1_debutant/Chapitre_03_Operateurs.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/1_debutant/Chapitre_03_Operateurs.ipynb) |
+| [4. Les Structures Conditionnelles](1_debutant/Chapitre_04_Conditions.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/1_debutant/Chapitre_04_Conditions.ipynb) |
+| [5. Les Boucles](1_debutant/Chapitre_05_Boucles.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/1_debutant/Chapitre_05_Boucles.ipynb) |
+| [6. Les Chaînes de Caractères](1_debutant/Chapitre_06_Chaines_de_caracteres.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/1_debutant/Chapitre_06_Chaines_de_caracteres.ipynb) |
+| [7. Les Listes et les Tuples](1_debutant/Chapitre_07_Listes_et_tuples.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/1_debutant/Chapitre_07_Listes_et_tuples.ipynb) |
+| [8. Les Dictionnaires et les Ensembles](1_debutant/Chapitre_08_Dictionnaires_et_ensembles.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/1_debutant/Chapitre_08_Dictionnaires_et_ensembles.ipynb) |
+| [9. Les Compréhensions](1_debutant/Chapitre_09_Comprehensions.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/1_debutant/Chapitre_09_Comprehensions.ipynb) |
+| [10. Les Fonctions](1_debutant/Chapitre_10_Fonctions.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/1_debutant/Chapitre_10_Fonctions.ipynb) |
+| [11. Les Fichiers](1_debutant/Chapitre_11_Fichiers.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/1_debutant/Chapitre_11_Fichiers.ipynb) |
 
 ## Niveau 2 : intermédiaire
 
@@ -34,10 +34,10 @@ Organiser son code avec des classes, gérer les erreurs et découper un projet e
 
 | Chapitre | Ouvrir |
 |---|---|
-| [0. Rappel des notions de base](2_intermediaire/Chapitre_00_Python_Rappel_Notions_de_Base.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/2_intermediaire/Chapitre_00_Python_Rappel_Notions_de_Base.ipynb) |
-| [1. Programmation Orientée Objet (POO)](2_intermediaire/Chapitre_01_POO.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/2_intermediaire/Chapitre_01_POO.ipynb) |
-| [2. Gestion des Exceptions](2_intermediaire/Chapitre_02_Exceptions.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/2_intermediaire/Chapitre_02_Exceptions.ipynb) |
-| [3. Les Modules et Packages](2_intermediaire/Chapitre_03_Modules_Packages.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/2_intermediaire/Chapitre_03_Modules_Packages.ipynb) |
+| [0. Rappel des notions de base](2_intermediaire/Chapitre_00_Python_Rappel_Notions_de_Base.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/2_intermediaire/Chapitre_00_Python_Rappel_Notions_de_Base.ipynb) |
+| [1. Programmation Orientée Objet (POO)](2_intermediaire/Chapitre_01_POO.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/2_intermediaire/Chapitre_01_POO.ipynb) |
+| [2. Gestion des Exceptions](2_intermediaire/Chapitre_02_Exceptions.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/2_intermediaire/Chapitre_02_Exceptions.ipynb) |
+| [3. Les Modules et Packages](2_intermediaire/Chapitre_03_Modules_Packages.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/2_intermediaire/Chapitre_03_Modules_Packages.ipynb) |
 
 ## Niveau 3 : avancé
 
@@ -45,23 +45,23 @@ Les outils plus poussés de Python, puis les bibliothèques utilisées en data s
 
 | Chapitre | Ouvrir |
 |---|---|
-| [4. Les Fonctions Lambda](3_avance/Chapitre_04_Fonctions_Lambda.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/3_avance/Chapitre_04_Fonctions_Lambda.ipynb) |
-| [5. Les fonctions map(), filter() et reduce()](3_avance/Chapitre_05_map_filter_reduce.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/3_avance/Chapitre_05_map_filter_reduce.ipynb) |
-| [6. Les Générateurs et le mot-clé `yield`](3_avance/Chapitre_06_Generateurs_yield.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/3_avance/Chapitre_06_Generateurs_yield.ipynb) |
-| [7. Les Décorateurs](3_avance/Chapitre_07_Decorateurs.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/3_avance/Chapitre_07_Decorateurs.ipynb) |
-| [8. Les Itérateurs (`__iter__`, `__next__`)](3_avance/Chapitre_08_Iterateurs.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/3_avance/Chapitre_08_Iterateurs.ipynb) |
-| [9. Les Expressions Régulières (Regex) avec le module `re`](3_avance/Chapitre_09_Regex.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/3_avance/Chapitre_09_Regex.ipynb) |
-| [10. Manipulation des fichiers JSON (`json`)](3_avance/Chapitre_10_JSON.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/3_avance/Chapitre_10_JSON.ipynb) |
-| [11. Le Multithreading en Python (`threading`)](3_avance/Chapitre_11_Multithreading.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/3_avance/Chapitre_11_Multithreading.ipynb) |
-| [12. Le Multiprocessing (`multiprocessing`)](3_avance/Chapitre_12_Multiprocessing.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/3_avance/Chapitre_12_Multiprocessing.ipynb) |
-| [13. La Programmation Asynchrone avec `asyncio`](3_avance/Chapitre_13_Asyncio.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/3_avance/Chapitre_13_Asyncio.ipynb) |
-| [14. Les interfaces graphiques avec Tkinter](3_avance/Chapitre_14_Tkinter.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/3_avance/Chapitre_14_Tkinter.ipynb) |
-| [15. NumPy](3_avance/Chapitre_15_NumPy.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/3_avance/Chapitre_15_NumPy.ipynb) |
-| [16. La bibliothèque Pandas](3_avance/Chapitre_16_Pandas.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/3_avance/Chapitre_16_Pandas.ipynb) |
-| [17. BeautifulSoup](3_avance/Chapitre_17_BeautifulSoup.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/3_avance/Chapitre_17_BeautifulSoup.ipynb) |
-| [18. Matplotlib](3_avance/Chapitre_18_Matplotlib.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/3_avance/Chapitre_18_Matplotlib.ipynb) |
-| [19. FastAPI](3_avance/Chapitre_19_FastAPI.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/3_avance/Chapitre_19_FastAPI.ipynb) |
-| [20. SQLAlchemy](3_avance/Chapitre_20_SQLAlchemy.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python-/blob/main/3_avance/Chapitre_20_SQLAlchemy.ipynb) |
+| [4. Les Fonctions Lambda](3_avance/Chapitre_04_Fonctions_Lambda.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/3_avance/Chapitre_04_Fonctions_Lambda.ipynb) |
+| [5. Les fonctions map(), filter() et reduce()](3_avance/Chapitre_05_map_filter_reduce.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/3_avance/Chapitre_05_map_filter_reduce.ipynb) |
+| [6. Les Générateurs et le mot-clé `yield`](3_avance/Chapitre_06_Generateurs_yield.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/3_avance/Chapitre_06_Generateurs_yield.ipynb) |
+| [7. Les Décorateurs](3_avance/Chapitre_07_Decorateurs.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/3_avance/Chapitre_07_Decorateurs.ipynb) |
+| [8. Les Itérateurs (`__iter__`, `__next__`)](3_avance/Chapitre_08_Iterateurs.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/3_avance/Chapitre_08_Iterateurs.ipynb) |
+| [9. Les Expressions Régulières (Regex) avec le module `re`](3_avance/Chapitre_09_Regex.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/3_avance/Chapitre_09_Regex.ipynb) |
+| [10. Manipulation des fichiers JSON (`json`)](3_avance/Chapitre_10_JSON.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/3_avance/Chapitre_10_JSON.ipynb) |
+| [11. Le Multithreading en Python (`threading`)](3_avance/Chapitre_11_Multithreading.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/3_avance/Chapitre_11_Multithreading.ipynb) |
+| [12. Le Multiprocessing (`multiprocessing`)](3_avance/Chapitre_12_Multiprocessing.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/3_avance/Chapitre_12_Multiprocessing.ipynb) |
+| [13. La Programmation Asynchrone avec `asyncio`](3_avance/Chapitre_13_Asyncio.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/3_avance/Chapitre_13_Asyncio.ipynb) |
+| [14. Les interfaces graphiques avec Tkinter](3_avance/Chapitre_14_Tkinter.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/3_avance/Chapitre_14_Tkinter.ipynb) |
+| [15. NumPy](3_avance/Chapitre_15_NumPy.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/3_avance/Chapitre_15_NumPy.ipynb) |
+| [16. La bibliothèque Pandas](3_avance/Chapitre_16_Pandas.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/3_avance/Chapitre_16_Pandas.ipynb) |
+| [17. BeautifulSoup](3_avance/Chapitre_17_BeautifulSoup.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/3_avance/Chapitre_17_BeautifulSoup.ipynb) |
+| [18. Matplotlib](3_avance/Chapitre_18_Matplotlib.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/3_avance/Chapitre_18_Matplotlib.ipynb) |
+| [19. FastAPI](3_avance/Chapitre_19_FastAPI.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/3_avance/Chapitre_19_FastAPI.ipynb) |
+| [20. SQLAlchemy](3_avance/Chapitre_20_SQLAlchemy.ipynb) | [Colab](https://colab.research.google.com/github/mgolomanta/Formation-Python/blob/main/3_avance/Chapitre_20_SQLAlchemy.ipynb) |
 
 Il y a aussi un [TP à faire](3_avance/TP_Python.pdf) : créer sa propre bibliothèque Python, puis s'entraîner sur les fonctions lambda.
 
@@ -72,8 +72,8 @@ Il y a aussi un [TP à faire](3_avance/TP_Python.pdf) : créer sa propre bibliot
 **Sur votre ordinateur**, avec Python 3.10 ou plus récent :
 
 ```bash
-git clone https://github.com/mgolomanta/Formation-Python-.git
-cd Formation-Python-
+git clone https://github.com/mgolomanta/Formation-Python.git
+cd Formation-Python
 pip install -r requirements.txt
 jupyter notebook
 ```
